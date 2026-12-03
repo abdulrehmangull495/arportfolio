@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import "./index.css";
 import ScrollToTop from "./ScrollToTop";
 import Intro from "./Intro";
-
+import { FaFacebookF, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 function App() {
   return (
     <>
@@ -99,7 +99,7 @@ function App() {
             transition={{ duration: 0.6, delay: 0.7, ease: [0.65, 0, 0.35, 1] }}
           >
             <h3 className="contactme">Contact me</h3>
-            <a
+            {/* <a
               href="https://www.facebook.com/profile.php?id=100028939350475"
               target="_blank"
               aria-label="Facebook profile"
@@ -119,7 +119,36 @@ function App() {
             </a>
             <a href="https://wa.me/923141458867" target="_blank">
               <img src="what.png" alt="whatsapp" />
-            </a>
+            </a> */}
+
+            <div className="social-links">
+      <a
+        href="https://www.facebook.com/profile.php?id=100028939350475"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Facebook profile"
+      >
+        <FaFacebookF />
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/abdul-rehman-gull-1802b0246"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn profile"
+      >
+        <FaLinkedinIn />
+      </a>
+
+      <a
+        href="https://wa.me/923141458867"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp"
+      >
+        <FaWhatsapp />
+      </a>
+    </div>
           </motion.div>
         </motion.aside>
         {/*  main content */}

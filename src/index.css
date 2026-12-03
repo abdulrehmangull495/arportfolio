@@ -107,6 +107,7 @@ body {
 }
 .contactme {
   padding-bottom: 5px;
+  font-size: 18px;
 }
 .label {
   font-weight: 500;
@@ -162,6 +163,34 @@ body {
 .social img:hover {
   filter: grayscale(0) invert(0);
 }  */
+
+.social-links a i {
+  font-size: 24px;
+  color:  #d6a71a;
+  transition: color 0.3s, transform 0.3s;
+}
+.social-links a:hover i {
+  color: #9c7c1c;
+  transform: translateY(-3px);
+}
+
+.social-links {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  
+}
+
+.social-links a {
+  font-size: 18px;
+  color:  #d6a71a;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.social-links a:hover {
+  color: #9c7c1c;
+  transform: translateY(-3px);
+}
 
 /* maincontent */
 /* navbar */
