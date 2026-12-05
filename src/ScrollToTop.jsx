@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import "./App.css"
+import { FaArrowUp } from "react-icons/fa";
 const ScrollToTop = () => {
 const [visible, setVisible] = useState(false);
 
@@ -18,7 +19,8 @@ const [visible, setVisible] = useState(false);
     <button
       onClick={scrollTop}
       className={`scroll-btn ${visible ? "show" : ""}`}>
-      ↑
+      {/* ↑ */}
+      <FaArrowUp />
     </button>
   );
 };

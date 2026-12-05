@@ -822,9 +822,32 @@ function App() {
               <div className="liner"></div>
             </div>
           </motion.div>
+          
         </div>
         <ScrollToTop />
       </main>
+      {/* Let's build something */}
+{/* <motion.div
+  id="contact"
+  initial={{ opacity: 0, y: 30 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true, amount: 0.3 }}
+  transition={{ duration: 0.6, ease: "easeOut" }}
+  className="contact-band"
+>
+  <h2>Let's build something that brings you business.</h2>
+  <p>Looking for a Frontend Developer? Or a website for your business? Let's talk.</p>
+  <div className="contact-buttons">
+    <a className="btn-gold" href="mailto:abdulrehmangull495@gmail.com">Email Me</a>
+    <a className="btn-outline" href="https://wa.me/923141458867" target="_blank" rel="noopener noreferrer">WhatsApp Me</a>
+  </div>
+  <div className="contact-lines">
+    <span>✉️ <a href="mailto:abdulrehmangull495@gmail.com">abdulrehmangull495@gmail.com</a></span>
+    <span>📞 <a href="tel:03141458867">0314 1458867</a></span>
+    <span>💻 <a href="https://github.com/abdulrehmangull495" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+    <span>🔗 <a href="https://www.linkedin.com/in/abdul-rehman-gull-1802b0246" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+  </div>
+</motion.div> */}
     </>
   );
 }

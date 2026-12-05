@@ -353,6 +353,42 @@ body{
   background: #616161;
   transform: translateY(-3px);
 }
+
+.scroll-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 48px;
+  height: 48px;
+  background: #ffbf00;
+  color: #141414;
+  border: none;
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  z-index: 999;
+  box-shadow: 0 4px 15px rgba(255, 191, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroll-btn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.scroll-btn:hover {
+  background: #d6a71a;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 191, 0, 0.45);
+}
  @media screen and (max-width:1200px) {
 
    .main-container{
