@@ -377,13 +377,10 @@ function App() {
                     Live Preview ↗
                   </a>
                   <p>
-                    Built a responsive e commerce frontend using React.js,
-                    JavaScript, Bootstrap 5 and CSS3. Implemented reusable
-                    product components, product search and filtering, React
-                    Router based navigation, a functional shopping cart with add
-                    and remove functionality, form validation, dark mode and
-                    smooth UI animations using Framer Motion. Designed the
-                    interface to work across desktop, tablet and mobile screens.
+                    Built a responsive React.js e-commerce frontend with
+                    reusable product components, search and filtering, a
+                    functional cart, dark mode, and smooth Framer Motion
+                    animations.
                   </p>
                   <span>React.js</span>
                   <span>JavaScript</span>
@@ -398,7 +395,7 @@ function App() {
                 className="project"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.7 }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, ease: "easeOut" }}
               >
                 <a href="https://brightsmilestudio.surge.sh/" target="_blank">
@@ -436,7 +433,7 @@ function App() {
                 className="project"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.7 }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, ease: "easeOut" }}
               >
                 <a href="https://apex-school-ten.vercel.app/" target="_blank">
@@ -471,7 +468,7 @@ function App() {
                 className="project"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.13 }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, ease: "easeOut" }}
               >
                 <a href="https://adsliticsdash.vercel.app/" target="_blank">
@@ -507,7 +504,7 @@ function App() {
                 className="project"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, ease: "easeOut" }}
               >
                 <a href="https://brarchitct.surge.sh/" target="_blank">
@@ -543,7 +540,7 @@ function App() {
                 className="project"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.18 }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, ease: "easeOut" }}
               >
                 <a href="https://kitemens.surge.sh/" target="_blank">
@@ -578,7 +575,7 @@ function App() {
                 className="project"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.22 }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, ease: "easeOut" }}
               >
                 <a href="https://coffeenest.surge.sh/" target="_blank">
@@ -614,7 +611,7 @@ function App() {
                 className="project"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.26 }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, ease: "easeOut" }}
               >
                 <a href="https://inkomoko.surge.sh/" target="_blank">
