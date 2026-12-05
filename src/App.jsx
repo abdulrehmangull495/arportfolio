@@ -187,14 +187,7 @@ function App() {
             <h2 className="headingabout">About Me</h2>
             <div className="line"></div>
             <p className="content">
-              I'm a Frontend Developer focused on building responsive,
-              user-friendly web applications that turn ideas into functional
-              products. With 5 to 6 months of hands-on experience, I work with
-              React.js, JavaScript, HTML5, CSS3, Tailwind CSS and Bootstrap 5
-              to create reusable components and clean, efficient interfaces. I
-              enjoy solving real-world frontend challenges and continuously
-              improving my React and JavaScript skills to deliver practical,
-              high-quality web experiences.
+              abdul rehman
             </p>
           </motion.div>
 
