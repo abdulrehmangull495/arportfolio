@@ -187,14 +187,13 @@ function App() {
             <h2 className="headingabout">About Me</h2>
             <div className="line"></div>
             <p className="content">
-              I'm a Frontend Developer focused on building responsive,
-              user-friendly web applications that turn ideas into functional
-              products. With 5 to 6 months of hands-on experience, I work with
-              React.js, JavaScript, HTML5, CSS3, Tailwind CSS and Bootstrap 5
-              to create reusable components and clean, efficient interfaces. I
-              enjoy solving real-world frontend challenges and continuously
-              improving my React and JavaScript skills to deliver practical,
-              high-quality web experiences.
+              Most websites look good but don't bring business visitors leave
+              without calling or booking. I build websites that fix that. I'm a
+              Frontend Developer with 5 to 6 months of hands-on experience in
+              React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap 5,
+              WordPress and WooCommerce. I focus on clean, responsive
+              interfaces and reusable components, with clear calls to action and
+              easy booking so a visitor always knows what to do next.
             </p>
           </motion.div>
           {/* Experience */}
