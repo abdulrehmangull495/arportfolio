@@ -122,33 +122,33 @@ function App() {
             </a> */}
 
             <div className="social-links">
-      <a
-        href="https://www.facebook.com/profile.php?id=100028939350475"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Facebook profile"
-      >
-        <FaFacebookF />
-      </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=100028939350475"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook profile"
+              >
+                <FaFacebookF />
+              </a>
 
-      <a
-        href="https://www.linkedin.com/in/abdul-rehman-gull-1802b0246"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="LinkedIn profile"
-      >
-        <FaLinkedinIn />
-      </a>
+              <a
+                href="https://www.linkedin.com/in/abdul-rehman-gull-1802b0246"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile"
+              >
+                <FaLinkedinIn />
+              </a>
 
-      <a
-        href="https://wa.me/923141458867"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="WhatsApp"
-      >
-        <FaWhatsapp />
-      </a>
-    </div>
+              <a
+                href="https://wa.me/923141458867"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <FaWhatsapp />
+              </a>
+            </div>
           </motion.div>
         </motion.aside>
         {/*  main content */}
@@ -391,6 +391,45 @@ function App() {
                   <span>Framer Motion</span>
                   <span>Bootstrap 5</span>
                   <span>CSS3</span>
+                </div>
+              </motion.div>
+
+              <motion.div
+                className="project"
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.7 }}
+                transition={{ duration: 0.5, ease: "easeOut" }}
+              >
+                <a href="https://brightsmilestudio.surge.sh/" target="_blank">
+                  <img
+                    className="ads"
+                    src="dentist studio.png"
+                    alt="dentist studio"
+                    width={"100px"}
+                    height={"100px"}
+                  />
+                </a>
+                <div className="card">
+                  <h3>BrightSmile Dental Studio- Demo Website</h3>
+                  <a
+                    href="https://brightsmilestudio.surge.sh/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="projects-link"
+                  >
+                    Live Preview ↗
+                  </a>
+                  <p>
+                    A conversion-focused demo website for a dental clinic in
+                    London. Built in one day with online booking, WhatsApp
+                    appointment flow, fixed treatment prices, and a mobile-first
+                    responsive design. Made to show clinic owners how a modern
+                    website turns visitors into bookings.
+                  </p>
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
                 </div>
               </motion.div>
               <motion.div
