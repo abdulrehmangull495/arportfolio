@@ -187,15 +187,14 @@ function App() {
             <h2 className="headingabout">About Me</h2>
             <div className="line"></div>
             <p className="content">
-              I build responsive and user friendly web experiences that turn
-              ideas and designs into functional, practical applications. I’m a
-              Frontend Developer with 5 to 6 months of hands on experience
-              working with React.js, JavaScript, HTML5, CSS3, Tailwind CSS and
-              Bootstrap 5. I specialize in building reusable components,
-              responsive interfaces and solving frontend challenges through real
-              world projects. Currently, I’m focused on strengthening my React
-              and JavaScript skills while building clean, efficient and
-              practical web applications.
+              I'm a Frontend Developer focused on building responsive,
+              user-friendly web applications that turn ideas into functional
+              products. With 5 to 6 months of hands-on experience, I work with
+              React.js, JavaScript, HTML5, CSS3, Tailwind CSS and Bootstrap 5
+              to create reusable components and clean, efficient interfaces. I
+              enjoy solving real-world frontend challenges and continuously
+              improving my React and JavaScript skills to deliver practical,
+              high-quality web experiences.
             </p>
           </motion.div>
 
@@ -337,6 +336,61 @@ function App() {
               </motion.div>
             </div>
           </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, ease: "easeOut" }}
+            style={{
+              display: "flex",
+              justifyContent: "space-around",
+              marginTop: "30px",
+              textAlign: "center",
+              flexWrap: "wrap",
+              gap: "20px",
+            }}
+          >
+            <div>
+              <h2 style={{ color: "#f5c518", fontSize: "24px", margin: 0 }}>
+                8+
+              </h2>
+              <p style={{ margin: 0, color: "#aaa" }}>Projects</p>
+            </div>
+            <div>
+              <h2 style={{ color: "#f5c518", fontSize: "24px", margin: 0 }}>
+                6
+              </h2>
+              <p style={{ margin: 0, color: "#aaa" }}>Technologies</p>
+            </div>
+            <div>
+              <h2 style={{ color: "#f5c518", fontSize: "24px", margin: 0 }}>
+                5 Months
+              </h2>
+              <p style={{ margin: 0, color: "#aaa" }}>Internship</p>
+            </div>
+          </motion.div>
+
+          {/* <motion.div
+  initial={{ opacity: 0, y: 30 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true, amount: 0.3 }}
+  transition={{ duration: 0.5, ease: "easeOut" }}
+  className="flex justify-around text-center flex-wrap gap-5 mt-12"
+>
+  <div>
+    <h2 className="text-yellow-400 text-2xl font-bold m-0">8</h2>
+    <p className="text-gray-400 m-0">Projects</p>
+  </div>
+  <div>
+    <h2 className="text-yellow-400 text-2xl font-bold m-0">6</h2>
+    <p className="text-gray-400 m-0">Technologies</p>
+  </div>
+  <div>
+    <h2 className="text-yellow-400 text-2xl font-bold m-0">5 Months</h2>
+    <p className="text-gray-400 m-0">Internship</p>
+  </div>
+</motion.div> */}
           {/* Certifications */}
           <motion.div id="portfolio">
             <motion.h1
